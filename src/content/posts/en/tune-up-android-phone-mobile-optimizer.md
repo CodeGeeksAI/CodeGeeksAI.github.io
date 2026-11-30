@@ -7,7 +7,7 @@ translationKey: mobile-optimizer
 urlSlug: tune-up-android-phone-mobile-optimizer
 tags: [ai, android, claude-code, codex]
 author: Fedele Mantuano
-draft: true
+draft: false
 ---
 
 Apps take longer and longer to open. When you try to record a video, your phone warns you that it’s running out of space. You open Settings, see a nearly full bar and wonder what you can delete without losing something you need. So you try an app that promises a one-tap clean-up, maybe even a second one. A little while later, you’re back where you started and looking up the price of a new phone.

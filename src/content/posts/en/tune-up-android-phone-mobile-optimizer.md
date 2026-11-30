@@ -24,6 +24,11 @@ Imagine that you have just 3 GB free and find out that your camera videos take u
 
 You’ll need an Android phone, a Mac, Windows or Linux computer, a USB cable that carries data, **Python 3.10 or later** and a local installation of Claude Code or Codex. Some cables only charge. If your phone charges but the computer can’t see it, try another cable.
 
+If your phone has a USB‑C port and you need to buy a cable, choose one that matches the port on your computer. Both of these models transfer data at up to 480 Mbps.
+
+- **USB‑C port (oval)** — [Amazon Basics USB‑C to USB‑C, 0.9 m](https://link.amazon/B0d5gvOeV)
+- **USB‑A port (rectangular)** — [Amazon Basics USB‑A to USB‑C, 0.9 m](https://www.amazon.it/dp/B085SBD8LC)
+
 ### Install ADB on your computer
 
 Open Terminal on Mac or Linux, or PowerShell on Windows. Use the command for your system:
@@ -133,6 +138,8 @@ The report might show that Android considers the battery to be in good condition
 
 ## Try it before you replace your phone
 
-Start with `mobile-doctor` and `mobile-storage`. In a few steps you can see what’s taking up space and decide whether to move some videos, remove an app you no longer use or look into a slowdown. If storage was the issue, you’ll notice the difference when you can save photos and videos again without a low-storage warning. When you’re done, you can turn **USB debugging** off in Developer options.
+Start with `mobile-doctor` and `mobile-storage`. In a few steps you can see what’s taking up space and decide whether to move some videos, remove an app you no longer use or look into a slowdown. If storage was the issue, you’ll notice the difference when you can save photos and videos again without a low-storage warning.
+
+**Turn off USB debugging when you’re done.** On your phone, open **Settings → Developer options** and switch off **USB debugging**. This closes ADB access over USB until you enable it again.
 
 Give it a try. If you found mobile-optimizer useful or it helped you reclaim space, **give us a star on GitHub**. [Visit the mobile-optimizer repository](https://github.com/CodeGeeksAI/mobile-optimizer)

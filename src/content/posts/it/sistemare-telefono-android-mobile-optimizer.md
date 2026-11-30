@@ -24,6 +24,11 @@ Immagina di avere soltanto 3 GB liberi e di scoprire che i video della fotocamer
 
 Ti servono un telefono Android, un computer con macOS, Windows o Linux, un cavo USB che trasferisca dati, **Python 3.10 o successivo** e una versione locale di Claude Code o Codex. Alcuni cavi servono solo a caricare: se il telefono si carica ma il computer non lo vede, prova con un altro cavo.
 
+Se il telefono ha una porta USB‑C e ti serve un cavo da comprare, scegli in base alla porta del computer. Entrambi questi modelli trasferiscono dati fino a 480 Mbps.
+
+- **Porta USB‑C (ovale)** — [Amazon Basics USB‑C → USB‑C, 0,9 m](https://link.amazon/B0d5gvOeV)
+- **Porta USB‑A (rettangolare)** — [Amazon Basics USB‑A → USB‑C, 0,9 m](https://www.amazon.it/dp/B085SBD8LC)
+
 ### Installa ADB sul computer
 
 Apri il Terminale su Mac o Linux, oppure PowerShell su Windows. Scegli il comando per il tuo sistema:
@@ -133,6 +138,8 @@ Il report può indicare che Android segnala la batteria in buono stato e che l�
 
 ## Prima di cambiare telefono, prova sul tuo
 
-Parti da `mobile-doctor` e `mobile-storage`. In pochi passaggi puoi vedere che cosa occupa spazio e decidere se spostare qualche video, togliere un’app che non usi più o indagare su un rallentamento. Se lo spazio era il problema, la differenza si vede appena torni a salvare foto e video senza l’avviso di memoria piena. A lavoro finito, puoi spegnere il **Debug USB** dalle Opzioni sviluppatore.
+Parti da `mobile-doctor` e `mobile-storage`. In pochi passaggi puoi vedere che cosa occupa spazio e decidere se spostare qualche video, togliere un’app che non usi più o indagare su un rallentamento. Se lo spazio era il problema, la differenza si vede appena torni a salvare foto e video senza l’avviso di memoria piena.
+
+**A lavoro finito, disattiva il Debug USB.** Sul telefono apri **Impostazioni → Opzioni sviluppatore** e spegni **Debug USB**. In questo modo chiudi l’accesso via ADB su USB fino alla prossima volta che lo riattivi.
 
 Provare per credere. Se mobile-optimizer ti è piaciuto o ti ha fatto recuperare spazio, **lasciaci una stella su GitHub**. [Vai al repository di mobile-optimizer](https://github.com/CodeGeeksAI/mobile-optimizer)

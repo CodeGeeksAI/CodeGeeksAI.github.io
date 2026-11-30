@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://CodeGeeksAI.github.io',
+  site: 'https://blog.codegeeks.ai',
   output: 'static',
   trailingSlash: 'always',
   security: {

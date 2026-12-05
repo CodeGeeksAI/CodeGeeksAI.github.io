@@ -8,6 +8,7 @@ urlSlug: sistemare-telefono-android-mobile-optimizer
 tags: [ai, android, claude-code, codex]
 author: Fedele Mantuano
 draft: false
+youtubeId: Yz6OBz_xBfo
 ---
 
 Il telefono ci mette sempre più tempo ad aprire le app. Quando vuoi fare un video, ti avvisa che lo spazio è quasi finito. Apri le impostazioni, vedi una barra piena e ti chiedi che cosa puoi cancellare senza perdere qualcosa che ti serve. Allora provi un’app che promette di pulire tutto in un tocco, magari ne provi anche una seconda. Dopo un po’ sei ancora al punto di partenza e inizi a guardare quanto costa un telefono nuovo.

@@ -25,6 +25,7 @@ const posts = defineCollection({
       .transform((tags) => [...new Set(tags)]),
     author: z.string().trim().min(1).default('Code Geeks'),
     draft: z.boolean().default(true),
+    githubRepositories: z.array(z.string().regex(/^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/)).default([]),
     youtubeId: z.string().regex(/^[A-Za-z0-9_-]{11}$/).optional(),
   }),
 });

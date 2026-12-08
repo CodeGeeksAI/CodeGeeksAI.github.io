@@ -4,6 +4,7 @@ description: "Come usare un confronto guidato per chiarire requisiti, vincoli e 
 pubDate: 2026-10-16
 lang: it
 translationKey: grill-me-before-coding
+githubRepositories: [mattpocock/skills]
 urlSlug: grill-me-prima-del-codice
 tags: [ai, coding, agentic-engineering]
 author: Fedele Mantuano

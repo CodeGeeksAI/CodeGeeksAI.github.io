@@ -89,6 +89,8 @@ Dates are metadata; they do not schedule publication or hide future-dated posts.
 Dates display in the selected language using UTC. Reading time is estimated at
 200 words per minute, with a minimum of one minute.
 Set optional `youtubeId` to an 11-character YouTube video ID to show a player.
+Use the optional `githubRepositories` list for repositories featured in an article, for example
+`githubRepositories: [CodeGeeksAI/mobile-optimizer]`. They appear with a GitHub icon in the article header.
 
 ### Article covers
 

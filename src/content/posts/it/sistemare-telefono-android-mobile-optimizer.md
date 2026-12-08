@@ -4,6 +4,7 @@ description: "Scopri cosa riempie o rallenta il tuo telefono Android e recupera 
 pubDate: 2026-11-30
 lang: it
 translationKey: mobile-optimizer
+githubRepositories: [CodeGeeksAI/mobile-optimizer]
 urlSlug: sistemare-telefono-android-mobile-optimizer
 tags: [ai, android, claude-code, codex]
 author: Fedele Mantuano

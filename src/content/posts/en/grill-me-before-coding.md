@@ -4,6 +4,7 @@ description: "How to use a guided discussion to clarify requirements, constraint
 pubDate: 2026-10-16
 lang: en
 translationKey: grill-me-before-coding
+githubRepositories: [mattpocock/skills]
 urlSlug: grill-me-before-coding
 tags: [ai, coding, agentic-engineering]
 author: Fedele Mantuano

@@ -4,6 +4,7 @@ description: "Find out what fills up or slows down your Android phone and reclai
 pubDate: 2026-11-30
 lang: en
 translationKey: mobile-optimizer
+githubRepositories: [CodeGeeksAI/mobile-optimizer]
 urlSlug: tune-up-android-phone-mobile-optimizer
 tags: [ai, android, claude-code, codex]
 author: Fedele Mantuano

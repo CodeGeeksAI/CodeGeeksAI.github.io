@@ -73,6 +73,9 @@ const navigation = [
     <main id="main" class:list={{ 'main-with-toc': wideArticle }} tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} <a href={`/${lang}/`}>{siteConfig.name}</a></span>
+      <a href={lang === 'it' ? 'https://codegeeks.ai/' : 'https://codegeeks.ai/en/'}>
+        {lang === 'it' ? 'Sito Code Geeks' : 'Code Geeks website'}
+      </a>
       <span>Italiano / English</span>
     </footer>
     <script>

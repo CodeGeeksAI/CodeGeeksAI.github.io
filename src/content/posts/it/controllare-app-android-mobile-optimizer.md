@@ -9,6 +9,7 @@ urlSlug: controllare-app-android-mobile-optimizer
 tags: [android, cybersecurity, clamav, claude-code, codex]
 author: Fedele Mantuano
 draft: false
+youtubeId: 8Mb0y3sfoZU
 ---
 
 Stai leggendo sul telefono e all’improvviso compare una pubblicità sopra la pagina. La chiudi. Quando ricapita, ti chiedi quale app l’abbia aperta e se l’antivirus troverebbe qualcosa tra le app installate. Per risalire al popup serve osservare il telefono mentre la finestra è visibile. Per il controllo antivirus servono i file delle app.

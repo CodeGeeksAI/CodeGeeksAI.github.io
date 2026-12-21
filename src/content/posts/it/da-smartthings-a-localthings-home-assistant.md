@@ -7,7 +7,7 @@ translationKey: smartthings-to-localthings-home-assistant
 urlSlug: da-smartthings-a-localthings-home-assistant
 tags: [home-assistant, smartthings, localthings, mcp, codex, claude-code]
 author: Fedele Mantuano
-draft: true
+draft: false
 youtubeId: vzwbJTImxDs
 githubRepositories: [mbillow/localthings, homeassistant-ai/ha-mcp]
 ---

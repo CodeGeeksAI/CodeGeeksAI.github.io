@@ -41,9 +41,18 @@ C’è un dettaglio importante per chi vuole fare a meno di Internet. Alla prima
 
 **La compatibilità dipende dal modello.** Alcuni apparecchi richiedono credenziali aggiuntive, altri espongono solo parte delle funzioni che trovi nell’app. Per questo abbiamo lasciato SmartThings configurato finché non abbiamo potuto confrontare i sensori.
 
-## Installa LocalThings da HACS o dal Marketplace
+## Perché conviene prenotare l’indirizzo IP
 
 Prima di cominciare, crea un backup di Home Assistant e scaricalo sul computer. Apri l’elenco dei dispositivi connessi al router e annota l’IP di ogni elettrodomestico. Home Assistant deve poter raggiungere quegli indirizzi, quindi attenzione alla rete ospiti se isola i dispositivi tra loro.
+
+Ti consigliamo di impostare una **prenotazione DHCP** per ogni elettrodomestico. Il server DHCP, che in casa di solito è integrato nel router, assegna gli indirizzi IP ai dispositivi. Nelle sue impostazioni associa l’indirizzo MAC della scheda Wi-Fi della lavatrice al suo IP attuale. Così, ogni volta che la lavatrice si collega, riceve lo stesso IP. Ripeti l’operazione per l’asciugatrice.
+
+Senza prenotazione l’IP può cambiare. [La documentazione di LocalThings](https://github.com/mbillow/localthings#when-an-appliances-ip-address-changes) distingue due casi.
+
+- Se l’elettrodomestico comunica il proprio MAC Wi-Fi a LocalThings e Home Assistant rileva il nuovo IP tramite DHCP, LocalThings aggiorna automaticamente l’indirizzo.
+- Se il nuovo IP non viene rilevato, Home Assistant può continuare a mostrare l’ultimo stato noto anche quando l’apparecchio è irraggiungibile. Controlla il nuovo IP sul router, apri **Impostazioni → Dispositivi e servizi → LocalThings** e scegli **Riconfigura** dal menu dell’apparecchio. Inserisci il nuovo IP senza eliminare il dispositivo. LocalThings verifica che sia lo stesso apparecchio e conserva entità, storico e automazioni.
+
+## Installa LocalThings da HACS o dal Marketplace
 
 [HACS](https://www.hacs.xyz/) significa *Home Assistant Community Store*. È il catalogo da cui puoi installare e aggiornare integrazioni, schede per le dashboard e temi creati dalla comunità. Prima di installare un componente, controlla chi lo mantiene e quali versioni supporta.
 

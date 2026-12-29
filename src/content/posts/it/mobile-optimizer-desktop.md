@@ -1,6 +1,6 @@
 ---
 title: "Mobile Optimizer diventa un’app per Mac. Gestisci il tuo Android senza usare il terminale"
-description: "Un tablet, un Mac e un NAS. Come leggere i grafici dello spazio, archiviare video con copie verificate e capire cosa succede se il trasferimento si interrompe."
+description: "Scopri cosa occupa spazio sul tuo smartphone o tablet Android e come archiviare foto e video sul Mac o su un NAS con una copia verificata."
 pubDate: 2026-12-23
 lang: it
 translationKey: mobile-optimizer-desktop
@@ -8,39 +8,52 @@ githubRepositories: [CodeGeeksAI/mobile-optimizer]
 urlSlug: mobile-optimizer-android-su-mac
 tags: [android, macos, open-source, ai]
 author: Fedele Mantuano
-draft: true
+draft: false
 ---
 
-Sul tablet che ho collegato al Mac ci sono 460 immagini e 29 video. Se volessi fare spazio prima di partire, da dove mi converrebbe iniziare?
+Prima di partire, vorrei liberare spazio su Android senza perdere le foto. Collego il dispositivo al Mac e apro Mobile Optimizer, che funziona sia con gli smartphone sia con i tablet Android. La scansione trova 460 immagini e 29 video. Da dove conviene cominciare?
 
 Le foto occupano circa 95 MB. I video **9,5 GB**. Anche cancellando tutte le immagini recupererei appena un centesimo dello spazio che potrei ottenere archiviando i video. E avrei perso 460 foto.
 
-È una delle prime cose che ho capito aprendo **Mobile Optimizer** sul Mac. In questo articolo ti mostro come leggere quei numeri e come trasferire un file su un disco o un NAS, con le schermate che ho acquisito dall’app collegata a un dispositivo Android. Ho ritagliato i dati personali. I valori sono quelli della prova.
+Ho aperto **Mobile Optimizer** sul Mac per capire quali file valesse la pena archiviare. Partiamo da un video e seguiamolo dal dispositivo Android fino alla sua cartella sul Mac o sul NAS.
 
-## Dal plugin alla finestra del Mac
+## Dal terminale all'applicazione MAC
 
-Quando abbiamo presentato [la prima versione di Mobile Optimizer](/it/blog/sistemare-telefono-android-mobile-optimizer/), per analizzare il telefono potevi chiedere aiuto a Claude Code o Codex. L’esperienza era comoda per chi già usava quei programmi. Per chi voleva semplicemente mettere le foto sul Mac, il primo ostacolo diventava capire quale assistente installare.
+Nella [prima guida a Mobile Optimizer](/it/blog/sistemare-telefono-android-mobile-optimizer/) usavamo il plugin da Claude Code o Codex per analizzare il telefono. Oggi puoi aprire una finestra sul Mac, guardare l’anteprima di un video e scegliere dove copiarlo. Per farlo bastano i comandi dell’app. L’assistente è disponibile se preferisci descrivere a parole i file che cerchi.
 
-Con l’app desktop colleghi il telefono, scegli una sezione e lavori con i file. Puoi arrivare fino alla copia verificata senza configurare un account AI. Se invece preferisci descrivere quello che vuoi ottenere, la casella delle richieste è sempre a portata di mano.
+Questa prima versione è per **Mac con chip Apple Silicon**. Se il progetto prenderà piede, realizzeremo l’app anche per **Windows e Linux**.
 
 ## La prima connessione
 
-Per questa versione servono un **Mac con chip Apple Silicon**, un telefono o tablet Android e un cavo USB che trasferisca dati. Il dettaglio del cavo conta. Può comparire il simbolo di ricarica anche quando il Mac non riesce a vedere il telefono.
+> **Attenzione · Primo avvio su macOS**
+>
+> Questa prima versione di Mobile Optimizer usa una firma ad hoc e Apple non ha autenticato l’app. Scarica **Mobile-Optimizer-macOS-arm64.zip** e **SHA256SUMS** dalla [stessa release del progetto](https://github.com/CodeGeeksAI/mobile-optimizer/releases). Per controllare lo ZIP, digita `shasum -a 256` in Terminale, aggiungi uno spazio, trascina lo ZIP nella finestra e premi Invio. Il risultato deve coincidere con il valore accanto al nome dello ZIP in **SHA256SUMS**.
+>
+> Estrai lo ZIP, trascina l’app in **Applicazioni** e aprila dal Finder. Se macOS avvisa che Apple non può verificare l’assenza di malware, procedi solo se ti fidi della provenienza e il checksum corrisponde.
+>
+> 1. Fai clic su **Fine** (**Done**) per conservare l’app. **Sposta nel Cestino** la rimuove.
+> 2. Apri **Impostazioni di Sistema → Privacy e sicurezza** e scorri fino a **Sicurezza**.
+> 3. Accanto a **Mobile Optimizer**, fai clic su **Apri comunque** (**Open Anyway**), se disponibile.
+> 4. Autenticati se richiesto e conferma con **Apri**.
+>
+> **Fermati** se macOS segnala che l’app è danneggiata o contiene malware. [Guida Apple per aprire le app in sicurezza](https://support.apple.com/it-it/102445).
 
-1. Nelle [release di Mobile Optimizer](https://github.com/CodeGeeksAI/mobile-optimizer/releases) cerca **Mobile-Optimizer-macOS-arm64.zip**. Se una vecchia release contiene solo il plugin, scegli quella che include l’app.
-2. Estrai lo ZIP e trascina Mobile Optimizer in Applicazioni. Python è già incluso.
-3. Al primo avvio, se manca ADB, l’app propone di leggere la licenza e scaricare gli strumenti di Google sul Mac. ADB è il programma che consente al computer di parlare con Android.
-4. Abilita il [debug USB nelle opzioni sviluppatore](https://developer.android.com/tools/adb?hl=it), collega il cavo, sblocca il dispositivo e autorizza soltanto il computer che riconosci. Disattiva il debug quando hai finito, se non ti serve.
+Per collegare un telefono o un tablet Android serve un **cavo USB dati**. Un cavo di sola ricarica porta corrente, ma manca del collegamento necessario a scambiare dati. Se sul telefono compare il fulmine e l’app continua ad aspettare un dispositivo, prova un cavo con cui hai già trasferito file.
 
-La distribuzione usa una firma locale ad hoc e non ha la notarizzazione Apple. macOS può bloccare la prima apertura. Controlla la provenienza del pacchetto e consulta le [istruzioni di Apple](https://support.apple.com/it-it/102445). Se compare un avviso di malware o di app danneggiata, fermati. Insieme allo ZIP trovi **SHA256SUMS** per controllare l’integrità del download.
+Se il tuo dispositivo Android ha una porta USB-C, puoi usare anche uno di questi cavi. Scegli in base alla porta del computer.
+
+- **USB-C (ovale)** · [Amazon Basics USB-C → USB-C, 0,9 m](https://link.amazon/B0d5gvOeV)
+- **USB-A (rettangolare)** · [Amazon Basics USB-A → USB-C, 0,9 m](https://www.amazon.it/dp/B085SBD8LC)
+
+1. Apri Mobile Optimizer. Python è incluso. Se manca **ADB**, il programma che permette al Mac di comunicare con Android, l’app ti propone la licenza e il download degli strumenti di Google.
+2. Segui il passaggio della nostra guida per [attivare il debug USB e autorizzare il collegamento](/it/blog/sistemare-telefono-android-mobile-optimizer/#attiva-il-debug-usb-e-autorizza-il-collegamento). Collega il cavo, sblocca il dispositivo e autorizza il tuo Mac. Quando hai finito puoi disattivare il debug USB.
+3. Apri **Panoramica**. Controlla il nome del dispositivo accanto al pallino verde **Connesso** e scegli **Analizza il telefono**. Qui vedo subito il livello di carica e i **67,5 GB disponibili** sul tablet.
+
+![Schermata iniziale Panoramica con il tablet connesso via ADB, la carica all’80% e 67,5 GB disponibili](/images/posts/mobile-optimizer-desktop/overview-it.webp)
 
 ## Tre numeri per rispondere a tre domande
 
-Dalla **Panoramica** vedo che il tablet ha ancora 67,2 GB liberi. In questo caso posso fare le prove con calma e tenere tutti gli originali.
-
-![Panoramica con la capacità del tablet e i pulsanti per esplorare lo spazio e preparare un piano](/images/posts/mobile-optimizer-desktop/overview-it.webp)
-
-Apro **Spazio** e lascio selezionato **Tutti i file condivisi**. Qui è facile scambiare il totale del dispositivo con quello della cartella.
+Per capire quanto spazio recupererei archiviando i video, apro **Spazio** e lascio selezionato **Tutti i file condivisi**. La capacità dell’intero dispositivo e il peso dei file accessibili rispondono a domande diverse.
 
 ![Grafico dell’intero dispositivo, file accessibili e tabella delle categorie con i video in testa](/images/posts/mobile-optimizer-desktop/storage-it.webp)
 
@@ -64,19 +77,23 @@ Scegli **Copia** e una cartella del Mac. Nella revisione controlla che il percor
 
 A questo punto torna alla Panoramica. Se lo spazio libero è rimasto uguale, la copia ha fatto esattamente il suo lavoro.
 
-Per liberare spazio c’è **Sposta**. Il motore confronta il contenuto tramite SHA-256 prima di rimuovere l’originale. Anche una copia identica già presente può soddisfare questa verifica. Un file omonimo con dati diversi viene preservato. Per i ricordi importanti, prima di togliere la copia dal telefono assicurati di avere anche un secondo backup.
+**Sposta** aggiunge un passaggio. Per ogni file, prima di rimuovere l’originale da Android, l’app lo ricontrolla e verifica che la copia a destinazione abbia la stessa dimensione e la stessa impronta **SHA-256**. Può valere anche una copia identica già presente. Se l’originale è cambiato o la copia non supera la verifica, l’app lascia l’originale sul dispositivo. Se trova un file con lo stesso nome ma contenuto diverso, segnala il conflitto e preserva entrambi. Per i ricordi importanti, tieni un secondo backup.
 
-## Perché un PDF sul NAS può impiegare più di un video
+### Come ritrovare i file dopo la copia
 
-Durante lo sviluppo abbiamo indagato su un ritardo che si presentava persino copiando un singolo PDF. Il tempo passava prima che iniziasse il trasferimento. Per trovare eventuali copie rinominate, l’app percorreva tutte le sottocartelle della destinazione. Su una condivisione di rete ogni consultazione dei metadati può comportare lavoro aggiuntivo.
+In **Impostazioni → Trasferimenti** scegli come organizzare le cartelle. Con **Anno e mese**, foto e video finiscono in sottocartelle come `2026/12`, mentre un PDF resta direttamente nella cartella scelta. **Mantieni le cartelle originali** conserva la struttura di Android. **Tutti i file nella cartella scelta** riunisce i file allo stesso livello.
 
-Adesso **Cerca duplicati in tutta la destinazione** è disattivato di default. Puoi attivarlo in **Impostazioni → Trasferimenti** se hai già un archivio organizzato e vuoi cercare anche i file rinominati.
+![Impostazioni Trasferimenti con Anno e mese selezionato e la ricerca estesa dei duplicati disattivata](/images/posts/mobile-optimizer-desktop/settings-it.webp)
 
-![La casella per la ricerca estesa dei duplicati è vuota](/images/posts/mobile-optimizer-desktop/settings-it.webp)
+**Cerca duplicati in tutta la destinazione** è disattivato all’inizio. Attivalo se nel tuo archivio potrebbero già esserci file rinominati o salvati altrove. Vale per qualsiasi tipo di file. L’app percorre le sottocartelle, individua i file della stessa dimensione e ne confronta il contenuto. **Questa ricerca rallenta la copia**, soprattutto su un NAS con molte cartelle, perché il Mac deve consultare l’archivio attraverso la rete.
 
-Per usare un NAS, monta la condivisione nel Finder e scegli una cartella dedicata. Se archivi foto di più telefoni, puoi assegnare un nome alla destinazione. L’organizzazione per anno e mese riguarda foto e video. Puoi anche conservare la struttura originale.
+Immagina di copiare `gita.mp4` nella cartella `2026/12` del NAS con la ricerca dei duplicati disattivata. L’app guarda solo se in quella cartella esiste già un file chiamato `gita.mp4`. Se il contenuto è identico, evita di copiarlo di nuovo. Se il contenuto è diverso, segnala un conflitto e conserva entrambi i file. Un video identico salvato come `vacanze.mp4` o in un’altra cartella sfugge a questa ricerca.
 
-La verifica della copia rimane attiva anche quando la ricerca estesa è spenta. Se cade la rete, ricollega lo stesso volume e lo stesso telefono, consulta **Attività** e rivedi il trasferimento interrotto prima di riprenderlo.
+Quando scrive una nuova copia, l’app ne confronta la dimensione e l’impronta SHA-256 con quelle dell’originale su Android. Questo controllo conferma che il video è arrivato integro e avviene anche con la ricerca dei duplicati disattivata.
+
+In **Impostazioni → Destinazioni** puoi registrare per quel dispositivo una cartella del Mac, un disco esterno o una condivisione di rete già montata nel Finder. Per esempio, registra la cartella dei video sul NAS con il nome **Archivio video** e scegli di mantenere le cartelle originali solo per quella destinazione. Nella revisione puoi anche cambiare l’organizzazione per un singolo trasferimento e controllare i percorsi prima di confermare.
+
+Se la rete cade, ricollega lo stesso volume e lo stesso telefono. In **Attività** puoi vedere quali file sono già stati verificati. In **File** scegli **Riprendi** per esaminare il trasferimento interrotto.
 
 ## Cosa pulire e cosa lasciare al suo posto
 
@@ -86,28 +103,41 @@ In **Spazio → Pulizia** vale la pena aprire i gruppi e controllare il contenut
 
 In **Applicazioni** ordina per dimensione e controlla l’ultimo uso. Se Android non ha registrato l’uso di un’app, potrebbe semplicemente mancare lo storico. Azzerare i dati può cancellare account locali, impostazioni e contenuti offline. Se il dubbio riguarda la sicurezza, abbiamo dedicato [un articolo separato alla scansione con il plugin](/it/blog/controllare-app-android-mobile-optimizer/).
 
-## Il tablet è davvero lento?
+## Come sta il tuo dispositivo Android?
 
-Durante la prova la CPU era al 5,2% e la RAM disponibile era 1,9 GB. La lettura della CPU dura due secondi. Se il tablet si blocca quando apri la galleria, ripeti la misura mentre avverti il problema e confrontala con quella a riposo.
+Apri **Diagnostica → Salute** per una lettura d’insieme. Nell’esempio il dispositivo ha l’80% di carica, la batteria è a 20,5 °C e il controller ne indica lo stato come **Buona**. La carica dice quanta energia resta oggi. Lo stato riporta come Android valuta la batteria. Nella stessa scheda trovi RAM disponibile, spazio libero, tempo dall’ultimo riavvio e data della patch Android.
 
-![Misura di CPU e memoria con gli interventi disponibili nella sezione Prestazioni](/images/posts/mobile-optimizer-desktop/performance-it.webp)
+![La scheda Salute riunisce batteria, RAM, spazio, tempo dall’ultimo riavvio e patch Android](/images/posts/mobile-optimizer-desktop/health-it.webp)
 
-Nella stessa schermata Android segnala di aver completato una richiesta di ricompilazione, con la possibilità che alcune app siano state saltate. Questo messaggio da solo non dice se la galleria ora si apre più in fretta. Per capirlo ripeti l’azione che ti sembrava lenta.
+Se la galleria si blocca quando apri un album, passa a **Prestazioni**. Scegli quanti processi visualizzare e premi **Misura prestazioni**. L’app legge la memoria e campiona la CPU per due secondi. Fai una misura a riposo e ripetila mentre apri l’album. Puoi così vedere quali processi impegnano la CPU o occupano più RAM proprio durante il rallentamento. I loro nomi restano sul Mac. **Storico** raccoglie le misurazioni disponibili per quel dispositivo.
 
-In **Diagnostica → Salute** trovi anche lo stato della batteria. Nella schermata scura si vedono separatamente la carica residua dell’80% e lo stato riportato dal controller.
+![La scheda Prestazioni prima della misura, con cinque processi per elenco e i quattro interventi da esaminare](/images/posts/mobile-optimizer-desktop/performance-it.webp)
 
-![Diagnostica in tema scuro con stato della batteria, temperatura e carica](/images/posts/mobile-optimizer-desktop/night-it.webp)
+### Esamina un intervento
+
+Ogni pulsante apre una revisione che descrive cosa verrà chiesto ad Android. Puoi leggerla, tornare indietro oppure confermare quel singolo intervento.
+
+- **Cache delle app** chiede ad Android di liberare spazio eliminando dati temporanei delle applicazioni. Le app possono impiegare più tempo al primo avvio mentre ricostruiscono la cache. Confronta lo spazio libero prima e dopo per vedere quanto hai recuperato.
+- **App in background** chiede ad Android di chiudere le app che tiene in memoria in attesa di riutilizzarle. I servizi attivi continuano a funzionare. La RAM liberata può essere occupata di nuovo e un’app chiusa dovrà ripartire quando la riapri.
+- **Ricompilazione app** chiede ad Android di usare i profili d’uso per ottimizzare il codice delle app. Tieni il dispositivo collegato. L’operazione può durare diversi minuti, scaldarlo e saltare alcune app. Per valutarne l’effetto, riprova ad aprire lo stesso album.
+- **Animazioni** cambia la durata delle animazioni di finestre e transizioni. Con **Durata dimezzata**, per esempio, il passaggio fra due schermate finisce prima. Da **Attività** puoi rivedere la modifica e ripristinare i valori precedenti quando il ripristino è disponibile.
 
 ## Che cosa fa l’AI e dove finiscono i dati
 
-Puoi scrivere «Mostrami i PDF» e controllare i filtri che compaiono. Alcune richieste vengono riconosciute sul Mac. Se scegli di usare un fornitore esterno, leggi la sezione **Privacy** e controlla quali informazioni verrebbero inviate e quali costi potrebbero esserci. Puoi continuare a usare i pulsanti anche senza collegare un assistente.
+Nella scheda **File**, prova a scrivere «Sposta i cinque video più grandi». L’assistente interpreta la richiesta. L’app cerca sul dispositivo, seleziona i file corrispondenti e prepara lo spostamento. Scegli la destinazione se manca, poi controlla quantità, dimensione e percorsi nella finestra di revisione. Puoi tornare alla selezione e cambiarla. **Solo la tua conferma nell’interfaccia avvia il trasferimento**. Da qui valgono le stesse verifiche di **Sposta**.
 
-Sotto la finestra c’è lo stesso motore Python del plugin. React e TypeScript gestiscono l’interfaccia, Tauri e Rust collegano i controlli al motore locale. Un comando a parole e un clic passano dagli stessi controlli sui file. L’approvazione resta nella schermata di revisione.
+Molte richieste, compresa la ricerca dei video più grandi, vengono interpretate sul Mac. Se colleghi un fornitore AI, questo può aiutare a tradurre una richiesta in filtri. In **Privacy** puoi controllare quali informazioni può ricevere, fra cui la domanda e lo spazio totale e quello disponibile. Se servono dettagli personali, l’app ti mostra il testo proposto e a chi verrebbe inviato, e ti chiede il consenso. L’elenco dei file, le anteprime e i contenuti restano fuori dalla richiesta al modello. I video dell’esempio passano da Android alla cartella che hai approvato. Puoi eseguire lo stesso trasferimento con filtri e pulsanti anche senza un account AI.
+
+Il plugin e l’app usano **lo stesso motore Python** per selezionare i file, verificare le copie ed eseguire gli interventi. Sul Mac, **React e TypeScript** disegnano le viste e **Tauri**, con un livello in **Rust**, collega i comandi della finestra al motore locale.
+
+## Al banco di un negozio di informatica
+
+Un cliente porta il telefono in negozio per farsi copiare i video prima di cambiarlo. In **Impostazioni → Modalità operatore**, il tecnico sceglie **Avvia sessione cliente**. Può registrare il disco del laboratorio tra le **Destinazioni professionali**. Il modello predefinito crea una cartella distinta per data, dispositivo e sessione. Anche se il cliente successivo porta lo stesso modello, i due archivi hanno percorsi diversi.
+
+Il tecnico seleziona i video, sceglie **Copia** per lasciare gli originali al cliente, controlla il percorso nella revisione e conferma. Dopo aver verificato la consegna, sceglie **Termina sessione**. L’app cancella chat, ricerche, anteprime e selezioni del cliente. Gli archivi consegnati restano al loro posto e i dati di recupero e il registro della sessione restano isolati. Per il cliente seguente il tecnico può riutilizzare la destinazione professionale e ripartire da una selezione vuota.
 
 ## Da dove partire
 
 - [Scarica lo ZIP per Mac Apple Silicon](https://github.com/CodeGeeksAI/mobile-optimizer/releases/latest/download/Mobile-Optimizer-macOS-arm64.zip)
 - [Consulta il manuale in italiano](https://github.com/CodeGeeksAI/mobile-optimizer/blob/main/docs/desktop/guida-utente.md)
 - [Esplora il codice e compila l’app](https://github.com/CodeGeeksAI/mobile-optimizer/blob/main/desktop/LEGGIMI.md)
-
-La prima volta scegli un file di cui hai già una copia. Alla fine della prova dovresti saper rispondere a due domande. Dove si trova il file sul Mac? E sul telefono è rimasto oppure no?
